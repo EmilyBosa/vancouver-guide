@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plan Your Visit | Vancouver, BC</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">Vancouver, BC</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="explore.html">Explore</a>
+        <a href="plan.html" aria-current="page">Plan your visit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap inner-page" tabindex="-1">
+    <h1>Plan your visit</h1>
+    <p class="intro">Pick a few stops, check how you’ll get there, and keep an indoor option handy.</p>
+
+    <div class="grid two">
+      <section class="card" aria-labelledby="checklist-title">
+        <h2 id="checklist-title">Trip checklist</h2>
+        <p id="checklist-help" class="muted">Select a task when it’s done. Select it again to undo.</p>
+        <p id="checklist-status" role="status">0 of 4 tasks complete.</p>
+        <fieldset id="trip-checklist" aria-describedby="checklist-help">
+          <legend>Before you go</legend>
+          <label><input type="checkbox" value="places"> Pick places to visit</label>
+          <label><input type="checkbox" value="route"> Plan a transit or walking route</label>
+          <label><input type="checkbox" value="hours"> Check opening hours</label>
+          <label><input type="checkbox" value="rain"> Pick a backup for rain</label>
+        </fieldset>
+        <noscript><p>Enable JavaScript to save your checklist and see your progress.</p></noscript>
+      </section>
+
+      <section class="card" aria-labelledby="day-title">
+        <h2 id="day-title">An easy first day</h2>
+        <ol class="itinerary">
+          <li><strong>Morning.</strong> Walk part of the Stanley Park seawall.</li>
+          <li><strong>Lunch.</strong> Grab something to eat at Granville Island.</li>
+          <li><strong>Afternoon.</strong> Head to Kitsilano Beach or visit the Museum of Vancouver.</li>
+        </ol>
+        <p><a href="https://www.translink.ca/trip-planner">Plan your route with TransLink</a></p>
+      </section>
+    </div>
+
+    <div class="page-links">
+      <a href="explore.html">← Back to Explore</a>
+      <a href="index.html">Back to Home</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">Vancouver, BC Visitor Guide · Human Factors final project</div>
+  </footer>
+</body>
+</html>
