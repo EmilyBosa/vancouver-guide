@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Explore | Vancouver, BC</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">Vancouver, BC</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="explore.html" aria-current="page">Explore</a>
+        <a href="plan.html">Plan your visit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap inner-page" tabindex="-1">
+    <h1>Explore Vancouver</h1>
+    <p class="intro">Choose what you feel like doing, then check the visitor information before you go.</p>
+
+    <div class="filters" role="group" aria-label="Filter places by interest" hidden>
+      <button type="button" data-filter="all" aria-pressed="true">All places</button>
+      <button type="button" data-filter="outdoors" aria-pressed="false">Outdoors</button>
+      <button type="button" data-filter="food" aria-pressed="false">Food</button>
+      <button type="button" data-filter="indoors" aria-pressed="false">Indoors</button>
+    </div>
+    <p id="results" class="muted" role="status">Showing all 4 places.</p>
+
+    <div class="grid two">
+      <article class="card" data-category="outdoors">
+        <p class="category">Outdoors</p>
+        <h2>Stanley Park</h2>
+        <p>Walk a stretch of the seawall, stop for a view of the harbour, or take a detour into the park.</p>
+        <a href="https://www.destinationvancouver.com/inspirations/outdoors/stanley-park-visitor-guide">Stanley Park visitor guide</a>
+      </article>
+
+      <article class="card" data-category="food">
+        <p class="category">Food</p>
+        <h2>Granville Island Public Market</h2>
+        <p>Pick up lunch from a market vendor and take a walk around the waterfront.</p>
+        <a href="https://granvilleisland.com/directions-and-parking">Granville Island hours and directions</a>
+      </article>
+
+      <article class="card" data-category="outdoors">
+        <p class="category">Outdoors</p>
+        <h2>Kitsilano Beach</h2>
+        <p>Bring a picnic or take a waterfront walk with views across English Bay.</p>
+        <a href="https://vancouver.ca/parks-recreation-culture/kitsilano-beach.aspx">Kitsilano Beach information</a>
+      </article>
+
+      <article class="card" data-category="indoors">
+        <p class="category">Indoors</p>
+        <h2>Museum of Vancouver</h2>
+        <p>Give yourself time to explore exhibits about Vancouver and its history.</p>
+        <a href="https://museumofvancouver.ca/">Museum of Vancouver visitor information</a>
+      </article>
+    </div>
+
+    <div class="page-links">
+      <a href="index.html">← Back to Home</a>
+      <a href="plan.html">Plan your visit →</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">Vancouver, BC Visitor Guide · Human Factors final project</div>
+  </footer>
+</body>
+</html>
